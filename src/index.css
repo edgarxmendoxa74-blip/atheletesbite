@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Athletes Bite Custom Styles */
+/* Vibrant athletic & healthy color palette - Matching Logo Branding */
+.bg-chick-yellow { background-color: #539E52; } /* Healthy Organic Green */
+.bg-chick-golden { background-color: #E86E25; } /* Energetic Logo Orange */
+.bg-chick-cream { background-color: #F4F6F3; } /* Sleek clean fitness light-gray background */
+.bg-chick-beige { background-color: #E6EAE4; } /* Premium light-green/grey card backdrop */
+.bg-chick-orange { background-color: #E86E25; } /* Vibrant Athletic Orange */
+.bg-chick-brown { background-color: #1E1E1E; } /* Dark charcoal athletic slate */
+.bg-chick-dark { background-color: #111111; } /* Sleek deep performance black */
+
+.text-chick-yellow { color: #539E52; }
+.text-chick-golden { color: #E86E25; }
+.text-chick-orange { color: #E86E25; }
+.text-chick-red { color: #EA580C; }
+.text-chick-brown { color: #1E1E1E; }
+.text-chick-dark { color: #111111; }
+.text-chick-white { color: #FFFFFF; }
+
+.border-chick-yellow { border-color: #539E52; }
+.border-chick-golden { border-color: #E86E25; }
+.border-chick-brown { border-color: #1E1E1E; }
+.border-chick-beige { border-color: #E6EAE4; }
+
+.ring-chick-golden { --tw-ring-color: #E86E25; }
+.ring-chick-yellow { --tw-ring-color: #539E52; }
+.ring-chick-orange { --tw-ring-color: #E86E25; }
+
+/* Gradient backgrounds - Athletes Bite Performance Inspired */
+.bg-chick-gradient {
+  background: linear-gradient(135deg, #E86E25 0%, #F97316 50%, #EA580C 100%);
+}
+
+.bg-chick-brown-gradient {
+  background: linear-gradient(135deg, #1E1E1E 0%, #151515 50%, #111111 100%);
+}
+
+.bg-chick-warm-gradient {
+  background: linear-gradient(to bottom, #F4F6F3 0%, #E6EAE4 100%);
+}
+
+/* Green Cart Colors */
+.bg-cart-green {
+  background-color: #539E52;
+}
+
+.bg-cart-green-dark {
+  background-color: #3F7E3E;
+}
+
+.bg-cart-gradient {
+  background: linear-gradient(135deg, #539E52 0%, #468745 50%, #3F7E3E 100%);
+}
+
+.text-cart-green {
+  color: #539E52;
+}
+
+.border-cart-green {
+  border-color: #539E52;
+}
+
+.hover\:bg-cart-green:hover {
+  background-color: #539E52;
+}
+
+.hover\:shadow-cart-green:hover {
+  box-shadow: 0 20px 25px -5px rgba(83, 158, 82, 0.3), 0 10px 10px -5px rgba(83, 158, 82, 0.2);
+}
+
+/* Hide scrollbar for mobile nav */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Image loading optimization */
+img {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+/* Preload critical images */
+.preload-image {
+  content: '';
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+  width: 1px;
+  height: 1px;
+}
